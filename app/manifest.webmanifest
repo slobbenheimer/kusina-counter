@@ -1,0 +1,1 @@
+{"name":"Kusina Counter","short_name":"Kusina Counter","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f6f5f8","theme_color":"#AD4A06","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"},{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
